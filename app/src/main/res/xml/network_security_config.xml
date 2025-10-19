@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- TẠM THỜI bật HTTP cleartext cho toàn bộ app -->
+    <base-config cleartextTrafficPermitted="true" />
+    <!-- (Giữ lại domain cũ nếu muốn, không bắt buộc)
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">thaolinh-001-site1.qtempurl.com</domain>
+    </domain-config>
+    -->
+</network-security-config>
